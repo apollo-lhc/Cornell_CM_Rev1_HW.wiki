@@ -17,4 +17,4 @@
 | Ku115 #1      | 00?           |  To NU/Hahn | |
 | VU7P  #1      | 00?           |  PSB 375 | |
 | VU080 #1      | 00?           |   PSB 375 | |
-| VU080 #2?      | 00?           |   Colorado/Glenn | |
+| VU080 #2      | 004           |   Colorado/Glein | |
