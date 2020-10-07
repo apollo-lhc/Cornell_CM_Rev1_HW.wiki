@@ -7,7 +7,11 @@
 *** CM001, bare board
 At Charlie's, VU7P-1, no KU15P
 ```
- Attach VU7P heatsink with thermal putty  
+ Attach VU7P heatsink with thermal putty
+ Install new 25G x 12 FireFlys, plus some 25Gx4
+ Cut a hole in a top cover to allow 25G x 12 heatsinks to clear
+ Assemble to SM that Charlie has at home
+ Test 25G X 12 FireFlys  
 ```
 
 *** CM002, bare board
