@@ -1,7 +1,8 @@
 *** ALL
 ```
  Look at redistribution of FireFlys
- Consider ECN to add wires for connecting legacy clock to clock-capable pins on VU7P if Kristian cannot use a Vivado constraint
+ Consider ECN to add wires for connecting legacy clock to clock-capable pins on
+ VU7P if Kristian cannot use a Vivado constraint
 ```
 
 *** CM001, bare board
