@@ -6,12 +6,12 @@
 ```
 
 *** CM001, bare board
-At Charlie's, VU7P-1, no KU15P
+At PSB, VU7P-1, no KU15P
 ```
- Attach VU7P heatsink with thermal putty
- Install new 25G x 12 FireFlys, plus some 25Gx4
- Cut a hole in a top cover to allow 25G x 12 heatsinks to clear
- Assemble to SM that Charlie has at home
+ X Attach VU7P heatsink with thermal putty
+ X Install new 25G x 12 FireFlys, plus some 25Gx4
+ X Cut a hole in a top cover to allow 25G x 12 heatsinks to clear
+ X Assemble to SM that Charlie has at home
  Test 25G X 12 FireFlys  
 ```
 
@@ -40,7 +40,8 @@ At Charlie's, Fast VU7P-2, no KU15P
 ```
  Attach VU7P heatsink with thermal putty
  Assemble with new FireFly configuration
- Send to ??? 
+ Send to BU to mate with SM Rev 2
+ Send to TIF 
 ```
 
 *** CM005
@@ -58,9 +59,9 @@ At BU, mated to SM #???, KU15P, VU7P
 *** CM006
 At BU, ATLAS board, KU15P, no VU7P
 ```
- Receive from BU
- Remove heat sinks and FireFlys
- Have MPL attach VU7P-1
+ X Receive from BU
+ X Remove heat sinks and FireFlys
+ X Have MPL attach VU7P-1
  Apply ECN001
  Apply ECN002
  Attach VU7P heatsink with thermal putty 
@@ -72,8 +73,8 @@ At BU, ATLAS board, KU15P, no VU7P
 At Charlie's, VU7P-1, KU15P
 ```
  Attach VU7P heatsink with thermal putty 
- Add wires to monitor K_VCCINT and V_VCCINT at LGA80D output and FPGA input
- Check thermal performance in each ATCA slot
+ X Add wires to monitor K_VCCINT and V_VCCINT at LGA80D output and FPGA input
+ X Check thermal performance in each ATCA slot
 ```
 
 *** CM008 "Apollo 09"
@@ -100,9 +101,9 @@ At TIF, mated to SM #???, KU15P, VU7P
 *** CM010
 At BU, ATLAS board, KU15P, no VU7P
 ```
- Receive from BU
- Remove heat sinks and FireFlys
- Have MPL attach VU7P-1
+ X Receive from BU
+ X Remove heat sinks and FireFlys
+ X Have MPL attach VU7P-1
  Apply ECN001
  Apply ECN002
  Attach VU7P heatsink with thermal putty 
