@@ -1,8 +1,6 @@
 *** ALL
 ```
  Look at redistribution of FireFlys
- Consider ECN to add wires for connecting legacy clock to clock-capable pins on
- VU7P if Kristian cannot use a Vivado constraint
 ```
 
 *** CM001, bare board
@@ -62,8 +60,8 @@ At BU, ATLAS board, KU15P, no VU7P
  X Receive from BU
  X Remove heat sinks and FireFlys
  X Have MPL attach VU7P-1
- Apply ECN001
- Apply ECN002
+ X Apply ECN001
+ X Apply ECN002
  Attach VU7P heatsink with thermal putty 
  Assemble with new FireFly configuration
  Send back to BU
@@ -104,8 +102,8 @@ At BU, ATLAS board, KU15P, no VU7P
  X Receive from BU
  X Remove heat sinks and FireFlys
  X Have MPL attach VU7P-1
- Apply ECN001
- Apply ECN002
+ X Apply ECN001
+ X Apply ECN002
  Attach VU7P heatsink with thermal putty 
  Assemble with new FireFly configuration
  Send back to BU
