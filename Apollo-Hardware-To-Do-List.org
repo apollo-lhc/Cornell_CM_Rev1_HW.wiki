@@ -4,20 +4,18 @@
 ```
 
 *** CM001, bare board
-At PSB, VU7P-1, no KU15P
+At Charlie's, VU7P-1, no KU15P
 ```
- X Attach VU7P heatsink with thermal putty
- X Install new 25G x 12 FireFlys, plus some 25Gx4
- X Cut a hole in a top cover to allow 25G x 12 heatsinks to clear
- X Assemble to SM that Charlie has at home
- Test 25G X 12 FireFlys  
+ Was used for testing 25Gx12 firefly, they have move to CM007 
 ```
 
 *** CM002, bare board
 At Charlie's, Fast VU7P-2, no KU15P
 ```
- Attach VU7P heatsink with thermal putty
  Assemble with new FireFly configuration
+ Mate to SM01
+ Test at PSB 
+ Unmate from SM01
  Send to BU to mate with SM Rev 2
  Send to TIF 
 ```
@@ -34,7 +32,7 @@ At Rui's, socketed VU7P, socketed KU15P
 ```
 
 *** CM004, bare board
-At Charlie's, Fast VU7P-2, no KU15P
+At PSB lab for Fatima, Fast VU7P-2, no KU15P
 ```
  Attach VU7P heatsink with thermal putty
  Assemble with new FireFly configuration
